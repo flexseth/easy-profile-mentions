@@ -54,8 +54,6 @@ npm run build
 5. Click a user or use **Arrow keys** to navigate and **Enter** to select
 6. The mention is inserted as a linked `@Display Name` inline element
 
-![Block editor mention dropdown](assets/screenshot-editor.png)
-
 ### In comment forms
 
 1. Navigate to any post with comments enabled
